@@ -11,6 +11,8 @@ author_profile: true
 Publications and Preprints
 ======
 
+**Chan, I. W.**, & Badescu, A. L. (2026). From Point Anomalies to Anomalous Driving Episodes: Interpreting Abnormal Driving from Vehicle Telematics. *arXiv preprint*, arXiv:2611.09782. [Preprint](https://arxiv.org/abs/2611.09782) · [Software](https://github.com/ianwengchan/HMMToolkit)
+
 Calcetero Vanegas, S., & **Chan, I. W.** (2026). A Dirichlet Mixed-Membership Model for Exact Multivariate Distributional Credibility. *arXiv preprint*, arXiv:2610.05741. [Preprint](https://arxiv.org/abs/2610.05741) · [Software](https://github.com/ianwengchan/DMMM.jl)
 
 **Chan, I. W.**, Badescu, A. L., & Lin, X. S. (2025). Assessing driving risk through unsupervised detection of anomalies in telematics time series data. *ASTIN Bulletin*, 55(2), 205–241. [Article](https://doi.org/10.1017/asb.2025.14) · [Software](https://github.com/ianwengchan/HMMToolkit)
@@ -23,14 +25,16 @@ Tseung, S. C., **Chan, I. W.**, Fung, T. C., Badescu, A. L., & Lin, X. S. (2023)
 Software
 ======
 
-**[DMMM.jl](https://github.com/ianwengchan/DMMM.jl)** — Julia package for estimation and prediction with the Dirichlet Mixed-Membership Model for multivariate distributional credibility. [Related Preprint](https://arxiv.org/abs/2610.05741)
+**[DMMM.jl](https://github.com/ianwengchan/DMMM.jl)** — A Julia package for estimation and prediction with the Dirichlet Mixed-Membership Model for multivariate distributional credibility. [Related Preprint](https://arxiv.org/abs/2610.05741)
 
-**[HMMToolkit](https://github.com/ianwengchan/HMMToolkit)** — Julia framework for fitting and analyzing discrete- and continuous-time hidden Markov models, with tools for unsupervised anomaly detection. [Related Article](https://doi.org/10.1017/asb.2025.14)
+**[HMMToolkit](https://github.com/ianwengchan/HMMToolkit)** — A Julia framework for fitting and analyzing discrete- and continuous-time hidden Markov models, including unsupervised detection of pointwise anomalies and anomalous intervals. [Related Article](https://doi.org/10.1017/asb.2025.14) · [Related Preprint](https://arxiv.org/abs/2611.09782)
 
 
 Presentations
 ======
 **Upcoming:**
+
+From Detection to Interpretation: Uncovering Driving Risk Patterns in Telematics Time Series, *Department of Decision Analytics and Operations Seminar,* City University of Hong Kong, Hong Kong, December 9, 2026
 
 **Past:**
 
