@@ -34,9 +34,10 @@ Presentations
 ======
 **Upcoming:**
 
-From Detection to Interpretation: Uncovering Driving Risk Patterns in Telematics Time Series, *Department of Decision Analytics and Operations Seminar,* City University of Hong Kong, Hong Kong, December 9, 2026
 
 **Past:**
+
+From Detection to Interpretation: Uncovering Driving Risk Patterns in Telematics Time Series, *Department of Decision Analytics and Operations Seminar,* City University of Hong Kong, Hong Kong, December 9, 2026
 
 Assessing Driving Risk from Telematics Time Series: From Anomaly Detection to Driving Patterns, *29th International Congress on Insurance: Mathematics and Economics,* Seoul, South Korea, June 29--July 3, 2026
 
