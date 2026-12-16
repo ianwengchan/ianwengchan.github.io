@@ -231,7 +231,77 @@ nav a{color:var(--body);font-size:.91rem;white-space:nowrap}
 .record-list p.award-link{margin-top:6px;font-size:.92rem}
 .award-link a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--award-line)}
 
-.theme-toggle{display:inline-grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);cursor:pointer;line-height:1;flex:none;font-size:1.27rem;padding:0}
+
+/* Section rhythm and visual hierarchy. */
+:root{--section-band:#f0f3f1}
+:root[data-theme="dark"]{--section-band:#202b31}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]){--section-band:#202b31}
+}
+main.shell{width:100%;max-width:none}
+main.shell>section{padding-inline:max(56px,calc((100% - 1130px)/2))}
+.section{padding-block:70px;border-top:1px solid var(--line);scroll-margin-top:12px}
+#research,#academic,#teaching,#miscellaneous{background:var(--section-band)}
+.section-heading,.activity-section .section-heading{margin-bottom:34px}
+.section-heading h2,.contact h2{font-size:clamp(2.55rem,4vw,3.1rem);font-weight:500;letter-spacing:-.045em;line-height:1.15}
+.group-heading{font-size:1.4rem;font-weight:650;letter-spacing:-.02em;color:var(--ink);line-height:1.35;margin-bottom:18px}
+.research-group+.research-group{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.presentation-group .group-heading{margin-bottom:16px}
+.presentation-heading .group-heading{margin-bottom:0}
+.presentation-heading{margin-bottom:16px}
+.institution,.contact-grid h3{font-size:1.12rem;font-weight:650}
+.software-item h3{font-size:1.75rem}
+.paper-links,.record-list .paper-links{font-size:.9rem}
+
+/* Compact, accessible header with native mobile dropdown. */
+.header-actions{display:flex;align-items:center;gap:clamp(16px,3vw,34px);min-width:0}
+.mobile-menu{display:none;position:relative}
+.mobile-menu summary{list-style:none;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 5px;cursor:pointer;font-size:.92rem;font-weight:600;color:var(--ink)}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.menu-chevron{width:8px;height:8px;border-bottom:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);display:inline-block}
+.mobile-menu[open] .menu-chevron{transform:rotate(225deg) translate(-2px,-2px)}
+.mobile-menu nav{position:absolute;right:0;top:calc(100% + 7px);width:min(260px,calc(100vw - 44px));max-height:calc(100dvh - 90px);overflow-y:auto;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:7px 0;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:0 12px 30px rgba(25,40,45,.14);z-index:6}
+.mobile-menu:not([open]) nav{display:none}
+.mobile-menu nav a{display:block;padding:10px 16px;font-size:.98rem;line-height:1.45;text-decoration:none;white-space:normal}
+.mobile-menu nav a:hover,.mobile-menu nav a:focus-visible{background:var(--soft);color:var(--accent)}
+.theme-toggle{display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);cursor:pointer;flex:none;padding:0}
 .theme-toggle:hover{background:var(--soft);border-color:var(--link-line)}
-.theme-toggle span{display:block;line-height:1;font-family:var(--sans);transform:translateY(-1px)}
-@media(max-width:560px){.theme-toggle{width:34px;height:34px;margin-left:auto}}
+.theme-toggle span{position:relative;display:block;width:22px;height:22px;font-size:0;line-height:0;transform:none}
+.theme-toggle span::before{content:"";position:absolute;inset:3px;border-radius:50%;box-shadow:-4px 3px 0 currentColor;transform:translate(2px,-1px)}
+/* Draw rays and the solar disk with CSS so the icon is never rendered as emoji. */
+:root[data-theme="dark"] .theme-toggle span{
+  background:linear-gradient(currentColor,currentColor) center top/1.5px 4px no-repeat,
+    linear-gradient(currentColor,currentColor) center bottom/1.5px 4px no-repeat,
+    linear-gradient(currentColor,currentColor) left center/4px 1.5px no-repeat,
+    linear-gradient(currentColor,currentColor) right center/4px 1.5px no-repeat;
+}
+:root[data-theme="dark"] .theme-toggle span::before{inset:6px;transform:none;box-shadow:none;border:1.5px solid currentColor}
+:root[data-theme="dark"] .theme-toggle span::after{content:"";position:absolute;inset:0;transform:rotate(45deg);background:inherit}
+
+@media(max-width:850px){
+  main.shell>section{padding-inline:28px}
+  .section{padding-block:56px}
+  .header-actions{gap:20px}
+}
+@media(max-width:640px){
+  .site-header{position:sticky}
+  .header-inner{min-height:66px;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding-block:0}
+  .header-actions{gap:12px}
+  .desktop-nav{display:none}
+  .mobile-menu{display:block}
+  .theme-toggle{width:40px;height:40px;margin-left:0}
+  html{scroll-padding-top:75px}
+}
+@media(max-width:560px){
+  main.shell>section{padding-inline:21px}
+  .section{padding-block:48px}
+  .profile{padding-bottom:46px}
+  .section-heading,.activity-section .section-heading{margin-bottom:27px}
+  .section-heading h2,.contact h2{font-size:2.4rem;line-height:1.13}
+  .group-heading{font-size:1.32rem;font-weight:650;margin-bottom:15px}
+  .research-group+.research-group{margin-top:30px;padding-top:25px}
+  .paper h4{font-size:1.15rem}
+  .presentation-heading .group-heading{font-size:1.25rem}
+  .software-item h3{font-size:1.6rem}
+  .institution,.contact-grid h3{font-size:1.08rem}
+}
