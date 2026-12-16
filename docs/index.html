@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sophia Chan, Assistant Professor of Actuarial Science at Nanyang Business School. Research in general insurance, vehicle telematics, cyber risk and statistical modelling.">
+<meta name="theme-color" content="#faf9f7">
+<script>
+(function(){
+  let saved;
+  try { saved = localStorage.getItem("sophia-theme"); } catch (_) {}
+  const theme = saved === "light" || saved === "dark" ? saved : (window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#171f24" : "#faf9f7");
+})();
+</script>
+<title>Sophia Chan | Actuarial Science</title>
+<link rel="canonical" href="https://ianwengchan.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="#top" aria-label="Sophia Chan, home">Sophia Chan</a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a class="contact-nav" href="#contact">Contact</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false"><span id="theme-icon" aria-hidden="true">☾</span></button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="shell">
+  <section class="intro" id="top" aria-labelledby="intro-title">
+    <div class="intro-copy">
+      <h1 id="intro-title">Ian Weng (Sophia) Chan</h1>
+      <p class="position">Assistant Professor of Actuarial Science</p>
+      <p class="affiliation">Division of Finance, Nanyang Business School<br>Nanyang Technological University, Singapore</p>
+      <p class="research-statement">Understanding insurance risk as it evolves.</p>
+    </div>
+    <figure class="portrait">
+      <img src="assets/portrait.jpg" alt="Portrait of Sophia Chan" width="448" height="448">
+    </figure>
+  </section>
+
+  <section class="profile" id="about" aria-label="About Sophia Chan">
+    <div class="profile-copy">
+      <p>My research focuses on statistical modelling of general insurance risks, with an emphasis on data-driven and interpretable models. My current work explores how granular time-series data, such as vehicle telematics and cyber telemetry, can support the dynamic assessment, continuous monitoring and prediction of insurance risk.</p>
+      <p>Before joining Nanyang Business School in 2025, I completed my PhD in Statistics (Actuarial Science) at the University of Toronto under the supervision of Professors Andrei L. Badescu and X. Sheldon Lin.</p>
+      <div class="profile-links" aria-label="Professional links">
+        <a href="https://scholar.google.com/citations?user=CqLpvL8AAAAJ&amp;hl=zh-TW&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://sg.linkedin.com/in/sophia-iwchan" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATE RESEARCH: copy an existing paper entry into Working papers or Journal publications. -->
+  <section id="research" class="research section" aria-labelledby="research-title">
+    <div class="section-heading"><h2 id="research-title">Research</h2></div>
+    <div class="research-group">
+      <h3 class="group-heading">Working papers</h3>
+      <article class="paper">
+        <div class="year">2026</div>
+        <div class="paper-main">
+          <h4><a href="https://arxiv.org/abs/2611.09782" target="_blank" rel="noopener">From Point Anomalies to Anomalous Driving Episodes: Interpreting Abnormal Driving from Vehicle Telematics</a></h4>
+          <p class="authors"><strong>Ian Weng Chan</strong>, Andrei L. Badescu</p>
+          <p class="venue">arXiv:2611.09782</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2611.09782" target="_blank" rel="noopener">Preprint</a><a href="https://github.com/ianwengchan/HMMToolkit" target="_blank" rel="noopener">Software</a></p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="year">2026</div>
+        <div class="paper-main">
+          <h4><a href="https://arxiv.org/abs/2610.05741" target="_blank" rel="noopener">A Dirichlet Mixed-Membership Model for Exact Multivariate Distributional Credibility</a></h4>
+          <p class="authors">Sebastian Calcetero Vanegas, <strong>Ian Weng Chan</strong></p>
+          <p class="venue">arXiv:2610.05741</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2610.05741" target="_blank" rel="noopener">Preprint</a><a href="https://github.com/ianwengchan/DMMM.jl" target="_blank" rel="noopener">Software</a></p>
+        </div>
+      </article>
+    </div>
+    <div class="research-group publications">
+      <h3 class="group-heading">Journal publications</h3>
+      <article class="paper">
+        <div class="year">2025</div>
+        <div class="paper-main">
+          <h4><a href="https://doi.org/10.1017/asb.2025.14" target="_blank" rel="noopener">Assessing Driving Risk Through Unsupervised Detection of Anomalies in Telematics Time Series Data</a></h4>
+          <p class="authors"><strong>Ian Weng Chan</strong>, Andrei L. Badescu, X. Sheldon Lin</p>
+          <p class="venue"><em>ASTIN Bulletin</em>, 55(2), 205–241</p>
+          <p class="paper-links"><a href="https://doi.org/10.1017/asb.2025.14" target="_blank" rel="noopener">Article</a><a href="https://github.com/ianwengchan/HMMToolkit" target="_blank" rel="noopener">Software</a></p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="year">2025</div>
+        <div class="paper-main">
+          <h4><a href="https://doi.org/10.1080/10920277.2024.2376816" target="_blank" rel="noopener">Data Mining of Telematics Data: Unveiling the Hidden Patterns in Driving Behavior</a></h4>
+          <p class="authors"><strong>Ian Weng Chan</strong>, Spark C. Tseung, Andrei L. Badescu, X. Sheldon Lin</p>
+          <p class="venue"><em>North American Actuarial Journal</em>, 29(2), 275–309</p>
+          <p class="paper-links"><a href="https://doi.org/10.1080/10920277.2024.2376816" target="_blank" rel="noopener">Article</a></p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="year">2023</div>
+        <div class="paper-main">
+          <h4><a href="https://doi.org/10.1111/jori.12436" target="_blank" rel="noopener">Improving Risk Classification and Ratemaking Using Mixture-of-Experts Models with Random Effects</a></h4>
+          <p class="authors">Spark C. Tseung, <strong>Ian Weng Chan</strong>, Tsz Chai Fung, Andrei L. Badescu, X. Sheldon Lin</p>
+          <p class="venue"><em>Journal of Risk and Insurance</em>, 90(3), 789–820</p>
+          <p class="paper-links"><a href="https://doi.org/10.1111/jori.12436" target="_blank" rel="noopener">Article</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="software" class="section" aria-labelledby="software-title">
+    <div class="section-heading"><h2 id="software-title">Research software</h2></div>
+    <div class="software-list">
+      <article class="software-item">
+        <h3><a href="https://github.com/ianwengchan/HMMToolkit" target="_blank" rel="noopener">HMMToolkit</a></h3>
+        <p>A Julia framework for fitting and analysing discrete- and continuous-time hidden Markov models, including unsupervised detection of pointwise anomalies and anomalous intervals.</p>
+        <p class="paper-links"><a href="https://github.com/ianwengchan/HMMToolkit" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.1017/asb.2025.14" target="_blank" rel="noopener">Related article</a><a href="https://arxiv.org/abs/2611.09782" target="_blank" rel="noopener">Related preprint</a></p>
+      </article>
+      <article class="software-item">
+        <h3><a href="https://github.com/ianwengchan/DMMM.jl" target="_blank" rel="noopener">DMMM.jl</a></h3>
+        <p>A Julia package for estimation and prediction with the Dirichlet Mixed-Membership Model for multivariate distributional credibility.</p>
+        <p class="paper-links"><a href="https://github.com/ianwengchan/DMMM.jl" target="_blank" rel="noopener">GitHub</a><a href="https://arxiv.org/abs/2610.05741" target="_blank" rel="noopener">Related preprint</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Insert confirmed research grants here when available. No empty section is displayed. -->
+  <section id="grants" class="section" aria-labelledby="grants-title" hidden>
+    <div class="section-heading"><h2 id="grants-title">Research grants</h2></div>
+    <div class="record-list"></div>
+  </section>
+
+  <!-- UPDATE PRESENTATIONS: add an entry with data-start-date and data-end-date to either presentation list. -->
+  <section id="academic" class="section activity-section" aria-labelledby="presentations-title">
+        <div class="section-heading"><h2 id="presentations-title">Presentations</h2></div>
+        <p class="upcoming-placeholder" id="upcoming-placeholder">Upcoming presentations will be posted here.</p>
+        <div class="presentation-group upcoming-group" id="upcoming-group" hidden>
+          <h3 class="group-heading" id="upcoming-title">Upcoming presentations</h3>
+          <ol class="record-list" id="upcoming-presentations"></ol>
+        </div>
+        <div class="presentation-group" id="past-group">
+          <div class="presentation-heading"><h3 class="group-heading">Past presentations</h3><button class="text-button" type="button" data-expand="presentations-list" aria-expanded="false" aria-controls="presentations-list">Show all</button></div>
+          <div id="presentations-list" class="scroll-list" tabindex="0" role="region" aria-label="Past presentations, scroll for older entries">
+          <ol class="record-list" id="past-presentations">
+            <li data-start-date="2026-12-09" data-end-date="2026-12-09"><time class="record-date" datetime="2026-12-09">9 Dec 2026</time><h4>City University of Hong Kong</h4><p>Department of Decision Analytics and Operations Seminar</p><p class="talk-title">From Detection to Interpretation: Uncovering Driving Risk Patterns in Telematics Time Series</p></li>
+            <li data-start-date="2026-06-29" data-end-date="2026-07-03"><span class="record-date">29 Jun – 3 Jul 2026</span><h4>29th International Congress on Insurance: Mathematics and Economics</h4><p>Seoul, South Korea</p><p class="talk-title">Assessing Driving Risk from Telematics Time Series: From Anomaly Detection to Driving Patterns</p></li>
+            <li data-start-date="2026-04-22" data-end-date="2026-04-22"><time class="record-date" datetime="2026-04-22">22 Apr 2026</time><h4>ASTIN Webinar</h4><p class="talk-title">Assessing Driving Risk Through Unsupervised Detection of Anomalies in Telematics Time Series Data</p></li>
+            <li data-start-date="2025-10-02" data-end-date="2025-10-02"><time class="record-date" datetime="2025-10-02">2 Oct 2025</time><h4>Canadian Institute of Actuaries Webcast</h4><p class="talk-title">Enhancing Auto-Insurance Ratemaking With Telematics Data</p></li>
+            <li data-start-date="2025-05-25" data-end-date="2025-05-28"><span class="record-date">25–28 May 2025</span><h4>Statistical Society of Canada Annual Meeting</h4><p>Saskatoon, Canada</p><p class="talk-title">Assessing Driving Risk via Telematics Time Series Data</p></li>
+            <li data-start-date="2024-07-18" data-end-date="2024-07-20"><span class="record-date">18–20 Jul 2024</span><h4>59th Actuarial Research Conference</h4><p>Murfreesboro, TN, USA</p><p class="talk-title">Data Mining of Telematics Data: Unveiling the Hidden Patterns in Driving Behaviour</p></li>
+            <li data-start-date="2024-07-08" data-end-date="2024-07-11"><span class="record-date">8–11 Jul 2024</span><h4>27th International Congress on Insurance: Mathematics and Economics</h4><p>Chicago, IL, USA</p><p class="talk-title">Data Mining of Telematics Data: Unveiling the Hidden Patterns in Driving Behaviour</p></li>
+            <li data-start-date="2024-04-26" data-end-date="2024-04-26"><time class="record-date" datetime="2024-04-26">26 Apr 2024</time><h4>Statistics Graduate Student Research Day</h4><p>University of Toronto</p><p class="talk-title">Data Mining of Telematics Data: Unveiling the Hidden Patterns in Driving Behaviour</p></li>
+            <li data-start-date="2023-03-13" data-end-date="2023-03-13"><time class="record-date" datetime="2023-03-13">13 Mar 2023</time><h4>iCAS Data Science and Analytics Forum</h4><p>Coronado, CA, USA</p><p class="talk-title">The Logit-weighted Reduced Mixture of Experts (LRMoE) — A flexible modeling tool for actuarial applications</p><p class="paper-links"><a href="https://github.com/UofTActuarial/Demo-LRMoE-jl/blob/master/notebooks/2023-iCAS-truncation-demo.ipynb" target="_blank" rel="noopener">Demo notebook</a></p></li>
+            <li data-start-date="2023-03-13" data-end-date="2023-03-15"><span class="record-date">13–15 Mar 2023</span><h4>CAS Ratemaking, Product and Modeling Seminar</h4><p>Coronado, CA, USA</p><p class="talk-title">Mixture-of-Experts Models for Claim Frequency and Severity</p><p class="paper-links"><a href="https://actsci.utstat.utoronto.ca/CAS-RPM-2023-Presentation/" target="_blank" rel="noopener">Presentation</a><a href="https://github.com/UofTActuarial/Demo-LRMoE-jl" target="_blank" rel="noopener">Demo repository</a></p></li>
+          </ol>
+        </div>
+          <p class="scroll-hint">Scroll to browse earlier presentations.</p>
+        </div>
+  </section>
+
+  <!-- UPDATE AWARDS: copy an existing award entry and replace its text and links. -->
+  <section class="section activity-section awards" id="awards" aria-labelledby="awards-title">
+        <div class="section-heading"><h2 id="awards-title">Honours &amp; awards</h2></div>
+        <ol class="record-list awards-list">
+          <li><span class="record-date">2024</span><h4>James C. Hickman Scholar</h4><p>Society of Actuaries</p><p class="award-link"><a href="https://www.soa.org/resources/announcements/press-releases/2024/hickman-scholars/" target="_blank" rel="noopener">SOA announcement</a></p></li>
+          <li><span class="record-date">2023</span><h4>Teaching Assistant Award</h4><p>University of Toronto, Department of Statistical Sciences</p></li>
+          <li><span class="record-date">2020</span><h4>Doctoral Recruitment Award</h4><p>University of Toronto, Faculty of Arts and Science</p></li>
+          <li><span class="record-date">2020</span><h4>Academic Achievement Award</h4><p>University of Toronto, Master of Financial Insurance</p></li>
+        </ol>
+        <details class="older-records">
+          <summary>Earlier awards and scholarships</summary>
+          <ol class="record-list awards-list">
+            <li><span class="record-date">2019</span><h4>The Provost’s Scholar Award</h4><p>Trinity College, University of Toronto</p></li>
+            <li><span class="record-date">2015–2019</span><h4>Dean’s List</h4><p>University of Toronto</p></li>
+            <li><span class="record-date">2016–2018</span><h4>The George Gray Falle Scholarships</h4><p>Trinity College, University of Toronto</p></li>
+          </ol>
+        </details>
+  </section>
+
+  <section class="section activity-section teaching" id="teaching" aria-labelledby="teaching-title">
+        <div class="section-heading"><h2 id="teaching-title">Teaching</h2></div>
+        <p class="institution">Nanyang Technological University</p>
+        <ul class="course-list">
+          <li><span class="course-code">BA3201</span><span>Life Contingencies and Demography<small>AY2025/26 and AY2026/27</small></span></li>
+          <li><span class="course-code">BA3202</span><span>Actuarial Statistics<small>AY2026/27</small></span></li>
+        </ul>
+        <details class="older-records teaching-details">
+          <summary>Previous teaching experience at the University of Toronto</summary>
+          <div class="teaching-history">
+            <p class="institution">Course instructor</p>
+            <p class="subtle">Summer 2023</p>
+            <ul class="course-list"><li><span class="course-code">ACT247</span><span>Introductory Life Contingencies</span></li></ul>
+            <p class="institution ta-title">Teaching assistant</p>
+            <p class="subtle">2020–2024 · Recipient of the Teaching Assistant Award, 2023</p>
+            <div class="teaching-scroll" tabindex="0" role="region" aria-label="Past teaching assistant courses, scroll for all">
+              <ul class="course-list ta-courses">
+                <li><span class="course-code">ACT230</span><span>Mathematics of Finance for Non-Actuaries <small>Fall 2020, 2022, 2024</small></span></li>
+                <li><span class="course-code">ACT240</span><span>Mathematics of Investment &amp; Credit <small>Fall 2021</small></span></li>
+                <li><span class="course-code">ACT247</span><span>Introductory Life Contingencies <small>Winter 2022–2024; Summer 2022</small></span></li>
+                <li><span class="course-code">ACT348</span><span>Advanced Life Contingencies <small>Fall 2021, 2022; Summer 2022</small></span></li>
+                <li><span class="course-code">ACT349</span><span>Corporate Finance for Actuarial Science <small>Fall 2022–2024</small></span></li>
+                <li><span class="course-code">ACT370</span><span>Financial Principles for Actuarial Science II <small>Winter 2021, 2022</small></span></li>
+                <li><span class="course-code">ACT451</span><span>Loss Models <small>Fall 2021</small></span></li>
+                <li><span class="course-code">ACT452</span><span>Loss Models II <small>Winter 2023, 2024</small></span></li>
+                <li><span class="course-code">ACT455</span><span>Advanced Topics in Actuarial Science <small>Winter 2021–2024</small></span></li>
+                <li><span class="course-code">ACT466</span><span>Credibility and Simulation <small>Winter 2021–2024</small></span></li>
+                <li><span class="course-code">STA2551</span><span>Finance and Insurance Case Studies <small>Winter 2021</small></span></li>
+                <li><span class="course-code"></span><span>Statistics Aid Centre <small>2023–2024</small></span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+  </section>
+
+  <section class="section activity-section education" id="education" aria-labelledby="education-title">
+        <div class="section-heading"><h2 id="education-title">Education</h2></div>
+        <ol class="record-list education-list">
+          <li><span class="record-date">2025</span><div><h4>PhD in Statistics (Actuarial Science)</h4><p>University of Toronto, Department of Statistical Sciences</p><p>Supervisors: Prof. Andrei L. Badescu and Prof. X. Sheldon Lin</p></div></li>
+          <li><span class="record-date">2020</span><div><h4>Master of Financial Insurance (MFI)</h4><p>University of Toronto, Department of Statistical Sciences</p><p>Recipient of the Academic Achievement Award</p></div></li>
+          <li><span class="record-date">2019</span><div><h4>Honours Bachelor of Science (HBSc)</h4><p>University of Toronto · Graduated with High Distinction</p><p>Specialist in Actuarial Science, Major in Statistics, Minor in Mathematics</p></div></li>
+        </ol>
+  </section>
+
+  <section class="section activity-section personal" id="miscellaneous" aria-labelledby="misc-title">
+    <div class="section-heading"><h2 id="misc-title">More about me</h2></div>
+    <div class="personal-copy">
+      <p>My full name is Ian Weng Chan, although I am more commonly known as Sophia. Ian Weng is my given name in full, and its spelling reflects the Portuguese rendering of the Cantonese pronunciation of my Chinese name. For English speakers, “Yan Wing” is closer to the actual Cantonese pronunciation.</p>
+      <p>I am an Associate of the Society of Actuaries (ASA). I speak Cantonese, Mandarin and English, and have elementary proficiency in Portuguese.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
+    <div class="contact-grid">
+      <div class="contact-office">
+        <h3>Address</h3>
+        <address>Nanyang Business School<br>Nanyang Technological University<br>91 Nanyang Avenue, Wee Cho Yaw Plaza<br>Singapore 639956</address>
+        <a class="map-link" href="https://maps.google.com/maps?vet=10CAAQoqAOahcKEwj40sqqmdyXAxUAAAAAHQAAAAAQBQ..i&amp;udm&amp;fvr=1&amp;pvq=Cg0vZy8xMW5fX2xyNnc2IgoKBEdhaWEQAhgDiQHx34liyHeh2A&amp;lqi=ChY5MSBuYW55YW5nIEF2ZW51ZSBHYWlhSOa2rvn_tICACFoiEAMYABgBGAIYAyIWOTEgbmFueWFuZyBhdmVudWUgZ2FpYZIBF2VkdWNhdGlvbmFsX2luc3RpdHV0aW9umgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDI1T01sSlhWVE5qYkVwbVRGVnpNR0ZyYnpSaWJsSjFZVEZWZEZWc1JSQUL6AQQIABBK&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=sg&amp;sa=X&amp;ftid=0x31da0f9e11806bb7:0xd8a177c86289dff1" target="_blank" rel="noopener">View on Google Maps</a>
+      </div>
+      <div class="contact-info">
+        <h3>Email</h3>
+        <p class="email-address">ianweng.chan [at] ntu.edu.sg</p>
+        <h3 class="profiles-heading">Profiles</h3>
+        <div class="contact-links">
+          <a href="https://dr.ntu.edu.sg/entities/person/Ian-Weng-Chan" target="_blank" rel="noopener">Official NTU profile</a>
+          <a href="https://sg.linkedin.com/in/sophia-iwchan" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Sophia Chan</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
