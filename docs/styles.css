@@ -267,10 +267,9 @@ main.shell>section{padding-inline:max(56px,calc((100% - 1130px)/2))}
 .theme-toggle{display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);cursor:pointer;flex:none;padding:0}
 .theme-toggle:hover{background:var(--soft);border-color:var(--link-line)}
 .theme-toggle span{position:relative;display:block;width:22px;height:22px;font-size:0;line-height:0;transform:none}
-.theme-toggle span::before{content:"";position:absolute;inset:3px;border-radius:50%;box-shadow:-4px 3px 0 currentColor;transform:translate(2px,-1px)}
-/* The dark-theme control uses a simple half-filled circle, not emoji. */
-:root[data-theme="dark"] .theme-toggle span::before{
-  inset:3px;transform:none;box-shadow:none;border:1.5px solid currentColor;
+/* Both themes use the same centred, CSS-drawn half-filled circle. */
+.theme-toggle span::before{
+  content:"";position:absolute;inset:3px;border-radius:50%;border:1.5px solid currentColor;
   background:linear-gradient(to right,currentColor 0%,currentColor 50%,transparent 50%,transparent 100%);
 }
 
