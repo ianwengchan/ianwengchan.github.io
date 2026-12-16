@@ -63,7 +63,6 @@ document.querySelectorAll('[data-expand]').forEach(button => {
 function setupTheme() {
   const toggle = document.getElementById('theme-toggle');
   if (!toggle) return;
-  const icon = document.getElementById('theme-icon');
   const media = window.matchMedia('(prefers-color-scheme: dark)');
   const key = 'sophia-theme';
   let choice = null;
@@ -76,7 +75,6 @@ function setupTheme() {
     toggle.setAttribute('aria-pressed', String(dark));
     toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     toggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
-    if (icon) icon.textContent = dark ? '☀' : '☾';
   };
   render(choice || (media.matches ? 'dark' : 'light'));
   toggle.addEventListener('click', () => {
@@ -89,3 +87,21 @@ function setupTheme() {
   else if (media.addListener) media.addListener(followSystem);
 }
 setupTheme();
+
+
+/* The native details element provides keyboard-accessible mobile navigation. */
+const mobileMenu = document.getElementById('mobile-menu');
+if (mobileMenu) {
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => { mobileMenu.open = false; });
+  });
+  document.addEventListener('click', event => {
+    if (mobileMenu.open && !mobileMenu.contains(event.target)) mobileMenu.open = false;
+  });
+  mobileMenu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMenu.open) {
+      mobileMenu.open = false;
+      mobileMenu.querySelector('summary')?.focus();
+    }
+  });
+}
